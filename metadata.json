@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Offline Satisfaction Survey",
+  "description": "An application to conduct satisfaction surveys that works offline, captures geolocation, and uses AI to generate survey questions.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
